@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generator": "GitHup",
- "updated": 1795917541,
+ "updated": 1795917841,
  "name": "StuxAPIs Status",
  "status": "up",
  "monitors": [
@@ -11,8 +11,8 @@
    "url": "https://stuxapis.net/",
    "status": "up",
    "code": 200,
-   "ms": 235,
-   "checked_at": 1795917540,
+   "ms": 228,
+   "checked_at": 1795917841,
    "last_change": {
     "at": 1795480290,
     "from": "down",
@@ -20,23 +20,23 @@
    },
    "uptime": {
     "24h": 100.0,
-    "7d": 97.419,
-    "30d": 98.586,
-    "90d": 98.586,
-    "all": 98.586
+    "7d": 97.435,
+    "30d": 98.589,
+    "90d": 98.589,
+    "all": 98.589
    },
    "avg_ms": {
-    "24h": 310,
-    "7d": 516,
-    "30d": 519,
-    "90d": 519,
-    "all": 519
+    "24h": 306,
+    "7d": 514,
+    "30d": 518,
+    "90d": 518,
+    "all": 518
    },
    "totals": {
-    "checks": 566,
-    "available": 558,
-    "ms_sum": 289543,
-    "ms_n": 558,
+    "checks": 567,
+    "available": 559,
+    "ms_sum": 289771,
+    "ms_n": 559,
     "first": 1794057256
    },
    "incident": null
@@ -47,8 +47,8 @@
    "url": "https://services.stuxapis.net/",
    "status": "up",
    "code": 200,
-   "ms": 129,
-   "checked_at": 1795917540,
+   "ms": 72,
+   "checked_at": 1795917841,
    "last_change": {
     "at": 1794057256,
     "from": null,
@@ -62,17 +62,17 @@
     "all": 100.0
    },
    "avg_ms": {
-    "24h": 130,
-    "7d": 149,
+    "24h": 128,
+    "7d": 148,
     "30d": 182,
     "90d": 182,
     "all": 182
    },
    "totals": {
-    "checks": 566,
-    "available": 566,
-    "ms_sum": 102906,
-    "ms_n": 566,
+    "checks": 567,
+    "available": 567,
+    "ms_sum": 102978,
+    "ms_n": 567,
     "first": 1794057256
    },
    "incident": null
@@ -83,8 +83,332 @@
    "url": "https://seasonaloverlayslibrary.stuxapis.net/",
    "status": "up",
    "code": 200,
-   "ms": 132,
-   "checked_at": 1795917540,
+   "ms": 90,
+   "checked_at": 1795917841,
+   "last_change": {
+    "at": 1790864334,
+    "from": null,
+    "to": "up"
+   },
+   "uptime": {
+    "24h": 100.0,
+    "7d": 100.0,
+    "30d": 100.0,
+    "90d": 100.0,
+    "all": 100.0
+   },
+   "avg_ms": {
+    "24h": 156,
+    "7d": 156,
+    "30d": 196,
+    "90d": 201,
+    "all": 201
+   },
+   "totals": {
+    "checks": 1917,
+    "available": 1917,
+    "ms_sum": 384857,
+    "ms_n": 1917,
+    "first": 1790864334
+   },
+   "incident": null
+  },
+  {
+   "slug": "kittens",
+   "name": "Kittens",
+   "url": "https://kittens.stuxapis.net/",
+   "status": "up",
+   "code": 200,
+   "ms": 206,
+   "checked_at": 1795917841,
+   "last_change": {
+    "at": 1795685163,
+    "from": "down",
+    "to": "up"
+   },
+   "uptime": {
+    "24h": 100.0,
+    "7d": 92.307,
+    "30d": 98.548,
+    "90d": 99.374,
+    "all": 99.374
+   },
+   "avg_ms": {
+    "24h": 210,
+    "7d": 251,
+    "30d": 287,
+    "90d": 311,
+    "all": 311
+   },
+   "totals": {
+    "checks": 1917,
+    "available": 1905,
+    "ms_sum": 592384,
+    "ms_n": 1905,
+    "first": 1790864334
+   },
+   "incident": null
+  },
+  {
+   "slug": "secretgen",
+   "name": "SecretGen",
+   "url": "https://secretgen.stuxapis.net/",
+   "status": "up",
+   "code": 200,
+   "ms": 604,
+   "checked_at": 1795917841,
+   "last_change": {
+    "at": 1790864334,
+    "from": null,
+    "to": "up"
+   },
+   "uptime": {
+    "24h": 100.0,
+    "7d": 100.0,
+    "30d": 100.0,
+    "90d": 100.0,
+    "all": 100.0
+   },
+   "avg_ms": {
+    "24h": 334,
+    "7d": 377,
+    "30d": 432,
+    "90d": 442,
+    "all": 442
+   },
+   "totals": {
+    "checks": 1917,
+    "available": 1917,
+    "ms_sum": 846982,
+    "ms_n": 1917,
+    "first": 1790864334
+   },
+   "incident": null
+  },
+  {
+   "slug": "flashview",
+   "name": "FlashView",
+   "url": "https://flashview.stuxapis.net/",
+   "status": "up",
+   "code": 200,
+   "ms": 72,
+   "checked_at": 1795917841,
+   "last_change": {
+    "at": 1794075096,
+    "from": null,
+    "to": "up"
+   },
+   "uptime": {
+    "24h": 100.0,
+    "7d": 100.0,
+    "30d": 100.0,
+    "90d": 100.0,
+    "all": 100.0
+   },
+   "avg_ms": {
+    "24h": 125,
+    "7d": 150,
+    "30d": 192,
+    "90d": 192,
+    "all": 192
+   },
+   "totals": {
+    "checks": 555,
+    "available": 555,
+    "ms_sum": 106652,
+    "ms_n": 555,
+    "first": 1794075096
+   },
+   "incident": null
+  },
+  {
+   "slug": "githubstats",
+   "name": "GithubStats",
+   "url": "https://githubstats.stuxapis.net/",
+   "status": "up",
+   "code": 200,
+   "ms": 303,
+   "checked_at": 1795917841,
+   "last_change": {
+    "at": 1790870537,
+    "from": null,
+    "to": "up"
+   },
+   "uptime": {
+    "24h": 100.0,
+    "7d": 100.0,
+    "30d": 100.0,
+    "90d": 100.0,
+    "all": 100.0
+   },
+   "avg_ms": {
+    "24h": 268,
+    "7d": 271,
+    "30d": 323,
+    "90d": 328,
+    "all": 328
+   },
+   "totals": {
+    "checks": 1913,
+    "available": 1913,
+    "ms_sum": 626688,
+    "ms_n": 1913,
+    "first": 1790870537
+   },
+   "incident": null
+  },
+  {
+   "slug": "stuxapis-soonpage",
+   "name": "StuxAPIs Soonpage",
+   "url": "https://soonpage.stuxapis.net/",
+   "status": "up",
+   "code": 200,
+   "ms": 67,
+   "checked_at": 1795917841,
+   "last_change": {
+    "at": 1794057256,
+    "from": null,
+    "to": "up"
+   },
+   "uptime": {
+    "24h": 100.0,
+    "7d": 100.0,
+    "30d": 100.0,
+    "90d": 100.0,
+    "all": 100.0
+   },
+   "avg_ms": {
+    "24h": 134,
+    "7d": 144,
+    "30d": 186,
+    "90d": 186,
+    "all": 186
+   },
+   "totals": {
+    "checks": 567,
+    "available": 567,
+    "ms_sum": 105260,
+    "ms_n": 567,
+    "first": 1794057256
+   },
+   "incident": null
+  },
+  {
+   "slug": "stuxapis-maintenancepage",
+   "name": "StuxAPIs Maintenancepage",
+   "url": "https://maintenancepage.stuxapis.net/",
+   "status": "up",
+   "code": 200,
+   "ms": 76,
+   "checked_at": 1795917841,
+   "last_change": {
+    "at": 1794057256,
+    "from": null,
+    "to": "up"
+   },
+   "uptime": {
+    "24h": 100.0,
+    "7d": 100.0,
+    "30d": 100.0,
+    "90d": 100.0,
+    "all": 100.0
+   },
+   "avg_ms": {
+    "24h": 104,
+    "7d": 118,
+    "30d": 131,
+    "90d": 131,
+    "all": 131
+   },
+   "totals": {
+    "checks": 567,
+    "available": 567,
+    "ms_sum": 74423,
+    "ms_n": 567,
+    "first": 1794057256
+   },
+   "incident": null
+  },
+  {
+   "slug": "stuxapis-servicepage",
+   "name": "StuxAPIs Servicepage",
+   "url": "https://servicepage.stuxapis.net/",
+   "status": "up",
+   "code": 200,
+   "ms": 77,
+   "checked_at": 1795917841,
+   "last_change": {
+    "at": 1794057256,
+    "from": null,
+    "to": "up"
+   },
+   "uptime": {
+    "24h": 100.0,
+    "7d": 100.0,
+    "30d": 100.0,
+    "90d": 100.0,
+    "all": 100.0
+   },
+   "avg_ms": {
+    "24h": 124,
+    "7d": 128,
+    "30d": 134,
+    "90d": 134,
+    "all": 134
+   },
+   "totals": {
+    "checks": 567,
+    "available": 567,
+    "ms_sum": 75989,
+    "ms_n": 567,
+    "first": 1794057256
+   },
+   "incident": null
+  },
+  {
+   "slug": "stuxapis-github-pages-redirect",
+   "name": "StuxAPIs GitHub Pages Redirect",
+   "url": "https://stuxapis.github.io/",
+   "status": "up",
+   "code": 200,
+   "ms": 16,
+   "checked_at": 1795917841,
+   "last_change": {
+    "at": 1794057256,
+    "from": null,
+    "to": "up"
+   },
+   "uptime": {
+    "24h": 100.0,
+    "7d": 100.0,
+    "30d": 100.0,
+    "90d": 100.0,
+    "all": 100.0
+   },
+   "avg_ms": {
+    "24h": 76,
+    "7d": 88,
+    "30d": 93,
+    "90d": 93,
+    "all": 93
+   },
+   "totals": {
+    "checks": 567,
+    "available": 567,
+    "ms_sum": 52717,
+    "ms_n": 567,
+    "first": 1794057256
+   },
+   "incident": null
+  },
+  {
+   "slug": "stuxapis-media-cdn",
+   "name": "StuxAPIs Media CDN",
+   "url": "https://global.media.stuxapis.net/icon.png",
+   "status": "up",
+   "code": 200,
+   "ms": 104,
+   "checked_at": 1795917841,
    "last_change": {
     "at": 1790864334,
     "from": null,
@@ -99,340 +423,16 @@
    },
    "avg_ms": {
     "24h": 159,
-    "7d": 156,
-    "30d": 196,
-    "90d": 201,
-    "all": 201
-   },
-   "totals": {
-    "checks": 1916,
-    "available": 1916,
-    "ms_sum": 384767,
-    "ms_n": 1916,
-    "first": 1790864334
-   },
-   "incident": null
-  },
-  {
-   "slug": "kittens",
-   "name": "Kittens",
-   "url": "https://kittens.stuxapis.net/",
-   "status": "up",
-   "code": 200,
-   "ms": 222,
-   "checked_at": 1795917540,
-   "last_change": {
-    "at": 1795685163,
-    "from": "down",
-    "to": "up"
-   },
-   "uptime": {
-    "24h": 100.0,
-    "7d": 92.258,
-    "30d": 98.547,
-    "90d": 99.373,
-    "all": 99.373
-   },
-   "avg_ms": {
-    "24h": 211,
-    "7d": 252,
-    "30d": 287,
-    "90d": 311,
-    "all": 311
-   },
-   "totals": {
-    "checks": 1916,
-    "available": 1904,
-    "ms_sum": 592178,
-    "ms_n": 1904,
-    "first": 1790864334
-   },
-   "incident": null
-  },
-  {
-   "slug": "secretgen",
-   "name": "SecretGen",
-   "url": "https://secretgen.stuxapis.net/",
-   "status": "up",
-   "code": 200,
-   "ms": 712,
-   "checked_at": 1795917540,
-   "last_change": {
-    "at": 1790864334,
-    "from": null,
-    "to": "up"
-   },
-   "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 100.0,
-    "all": 100.0
-   },
-   "avg_ms": {
-    "24h": 322,
-    "7d": 375,
-    "30d": 432,
-    "90d": 442,
-    "all": 442
-   },
-   "totals": {
-    "checks": 1916,
-    "available": 1916,
-    "ms_sum": 846378,
-    "ms_n": 1916,
-    "first": 1790864334
-   },
-   "incident": null
-  },
-  {
-   "slug": "flashview",
-   "name": "FlashView",
-   "url": "https://flashview.stuxapis.net/",
-   "status": "up",
-   "code": 200,
-   "ms": 141,
-   "checked_at": 1795917540,
-   "last_change": {
-    "at": 1794075096,
-    "from": null,
-    "to": "up"
-   },
-   "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 100.0,
-    "all": 100.0
-   },
-   "avg_ms": {
-    "24h": 128,
-    "7d": 151,
-    "30d": 192,
-    "90d": 192,
-    "all": 192
-   },
-   "totals": {
-    "checks": 554,
-    "available": 554,
-    "ms_sum": 106580,
-    "ms_n": 554,
-    "first": 1794075096
-   },
-   "incident": null
-  },
-  {
-   "slug": "githubstats",
-   "name": "GithubStats",
-   "url": "https://githubstats.stuxapis.net/",
-   "status": "up",
-   "code": 200,
-   "ms": 395,
-   "checked_at": 1795917540,
-   "last_change": {
-    "at": 1790870537,
-    "from": null,
-    "to": "up"
-   },
-   "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 100.0,
-    "all": 100.0
-   },
-   "avg_ms": {
-    "24h": 266,
-    "7d": 271,
-    "30d": 323,
-    "90d": 328,
-    "all": 328
-   },
-   "totals": {
-    "checks": 1912,
-    "available": 1912,
-    "ms_sum": 626385,
-    "ms_n": 1912,
-    "first": 1790870537
-   },
-   "incident": null
-  },
-  {
-   "slug": "stuxapis-soonpage",
-   "name": "StuxAPIs Soonpage",
-   "url": "https://soonpage.stuxapis.net/",
-   "status": "up",
-   "code": 200,
-   "ms": 138,
-   "checked_at": 1795917540,
-   "last_change": {
-    "at": 1794057256,
-    "from": null,
-    "to": "up"
-   },
-   "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 100.0,
-    "all": 100.0
-   },
-   "avg_ms": {
-    "24h": 137,
-    "7d": 144,
-    "30d": 186,
-    "90d": 186,
-    "all": 186
-   },
-   "totals": {
-    "checks": 566,
-    "available": 566,
-    "ms_sum": 105193,
-    "ms_n": 566,
-    "first": 1794057256
-   },
-   "incident": null
-  },
-  {
-   "slug": "stuxapis-maintenancepage",
-   "name": "StuxAPIs Maintenancepage",
-   "url": "https://maintenancepage.stuxapis.net/",
-   "status": "up",
-   "code": 200,
-   "ms": 96,
-   "checked_at": 1795917540,
-   "last_change": {
-    "at": 1794057256,
-    "from": null,
-    "to": "up"
-   },
-   "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 100.0,
-    "all": 100.0
-   },
-   "avg_ms": {
-    "24h": 106,
-    "7d": 118,
-    "30d": 131,
-    "90d": 131,
-    "all": 131
-   },
-   "totals": {
-    "checks": 566,
-    "available": 566,
-    "ms_sum": 74347,
-    "ms_n": 566,
-    "first": 1794057256
-   },
-   "incident": null
-  },
-  {
-   "slug": "stuxapis-servicepage",
-   "name": "StuxAPIs Servicepage",
-   "url": "https://servicepage.stuxapis.net/",
-   "status": "up",
-   "code": 200,
-   "ms": 103,
-   "checked_at": 1795917540,
-   "last_change": {
-    "at": 1794057256,
-    "from": null,
-    "to": "up"
-   },
-   "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 100.0,
-    "all": 100.0
-   },
-   "avg_ms": {
-    "24h": 126,
-    "7d": 128,
-    "30d": 134,
-    "90d": 134,
-    "all": 134
-   },
-   "totals": {
-    "checks": 566,
-    "available": 566,
-    "ms_sum": 75912,
-    "ms_n": 566,
-    "first": 1794057256
-   },
-   "incident": null
-  },
-  {
-   "slug": "stuxapis-github-pages-redirect",
-   "name": "StuxAPIs GitHub Pages Redirect",
-   "url": "https://stuxapis.github.io/",
-   "status": "up",
-   "code": 200,
-   "ms": 71,
-   "checked_at": 1795917540,
-   "last_change": {
-    "at": 1794057256,
-    "from": null,
-    "to": "up"
-   },
-   "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 100.0,
-    "all": 100.0
-   },
-   "avg_ms": {
-    "24h": 78,
-    "7d": 88,
-    "30d": 93,
-    "90d": 93,
-    "all": 93
-   },
-   "totals": {
-    "checks": 566,
-    "available": 566,
-    "ms_sum": 52701,
-    "ms_n": 566,
-    "first": 1794057256
-   },
-   "incident": null
-  },
-  {
-   "slug": "stuxapis-media-cdn",
-   "name": "StuxAPIs Media CDN",
-   "url": "https://global.media.stuxapis.net/icon.png",
-   "status": "up",
-   "code": 200,
-   "ms": 269,
-   "checked_at": 1795917540,
-   "last_change": {
-    "at": 1790864334,
-    "from": null,
-    "to": "up"
-   },
-   "uptime": {
-    "24h": 100.0,
-    "7d": 100.0,
-    "30d": 100.0,
-    "90d": 100.0,
-    "all": 100.0
-   },
-   "avg_ms": {
-    "24h": 162,
-    "7d": 170,
+    "7d": 169,
     "30d": 209,
     "90d": 250,
     "all": 250
    },
    "totals": {
-    "checks": 1916,
-    "available": 1916,
-    "ms_sum": 479846,
-    "ms_n": 1916,
+    "checks": 1917,
+    "available": 1917,
+    "ms_sum": 479950,
+    "ms_n": 1917,
     "first": 1790864334
    },
    "incident": null
@@ -440,7 +440,7 @@
  ],
  "cadence": {
   "window": 86400,
-  "checks": 22,
-  "every": 3793
+  "checks": 23,
+  "every": 3635
  }
 }
