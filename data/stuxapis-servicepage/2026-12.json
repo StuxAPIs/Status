@@ -1,3 +1,4 @@
 {"monitor":"stuxapis-servicepage","month":"2026-12","fields":["t","status","code","ms"],"checks":[
-[1796089823,"up",200,126]
+[1796089823,"up",200,126],
+[1796090123,"up",200,39]
 ]}

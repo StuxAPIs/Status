@@ -1,3 +1,4 @@
 {"monitor":"stuxapis-media-cdn","month":"2026-12","fields":["t","status","code","ms"],"checks":[
-[1796089823,"up",200,240]
+[1796089823,"up",200,240],
+[1796090123,"up",200,120]
 ]}
