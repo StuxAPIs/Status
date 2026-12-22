@@ -4,6 +4,12 @@ All notable changes to StuxAPIs' status page (status.stuxapis.net) are documente
 
 Since v26.10.23 this project uses [Date Versioning](https://datevers.ing) (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used Semantic Versioning.
 
+## v26.12.22
+
+### Changed
+
+- StuxAPIs' new motto, "The Code That Connects.", replaces "Powering the Stux.Group Ecosystem" in the README's footer line
+
 ## v26.11.21
 
 ### Fixed
