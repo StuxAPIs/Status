@@ -102,6 +102,6 @@ redistribution, see [LICENSE](LICENSE).
 
 ---
 
-*The Code That Connects | Part of the Stux.Group Brand of Companies.*
+*The Code That Connects | Part of the Stux.Group brand of businesses.*
 
 *Built & Maintained by <picture><source media="(prefers-color-scheme: dark)" srcset="https://global.media.stuxapis.net/icon-light.png"><source media="(prefers-color-scheme: light)" srcset="https://global.media.stuxapis.net/icon-dark.png"><img src="https://global.media.stuxapis.net/icon-dark.png" height="14" alt="StuxAPIs" valign="middle"></picture> [StuxAPIs](https://github.com/StuxAPIs), powered by [GitHup](https://githup.stux.group).*
